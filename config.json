@@ -1,0 +1,8 @@
+{
+    "latestVersion": "1.2.0",
+    "liburl"："https://github.com/YARGI735/heads/releases/download/v1.2.0/libYARGI.so",
+    "telegramChannel": "https://t.me/Morfex_Engine",
+    "updateMessage": "Yeni güncelleme mevcut！Yeniözellikler eklendi.",
+    "强制更新": 假的,
+    "更改日志": "-Hata düzeltmeleri\n-表演者iyileştirmeleri\n-Yeni arayüz"
+}
